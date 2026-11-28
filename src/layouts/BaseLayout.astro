@@ -139,5 +139,6 @@ const pageSchemas = schemas.map((item) => {
       </div>
     </div>
   </footer>
+  {INDEXING_ENABLED && !pageNoindex && <script is:inline defer src="/optional-analytics.js"></script>}
 </body>
 </html>
